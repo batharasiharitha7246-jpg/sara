@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Time Table</title>
+</head>
+<body>
+<h2 align="center">Class Time Table</h2>
+<table border="2" cellspacing="5" cellpadding="10" align="center">
+<caption><b>Weekly Time Table</b></caption>
+<tr>
+<th>Day</th>
+<th>9-10</th>
+<th>10-11</th>
+<th>11-12</th>
+<th>12-1</th>
+</tr>
+<tr>
+<td>Monday</td>
+<td>Maths</td>
+<td>Physics</td>
+<td colspan="2">Computer Lab</td>
+</tr>
+<tr>
+<td>Tuesday</td>
+<td>English</td>
+<td>Maths</td>
+<td>Physics</td>
+<td>Chemistry</td>
+</tr>
+<tr>
+<td>Wednesday</td>
+<td colspan="4">Sports</td>
+</tr>
+</table>
+</body>
+</html>
